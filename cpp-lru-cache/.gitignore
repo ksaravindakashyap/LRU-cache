@@ -1,0 +1,46 @@
+# Build directories
+build/
+cmake-build-*/
+
+# Compiled binaries
+*.exe
+*.out
+*.app
+*.dSYM/
+
+# Object files
+*.o
+*.obj
+*.so
+*.dylib
+*.dll
+
+# IDE files
+.vscode/
+.vs/
+*.vcxproj*
+*.sln
+*.user
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Debug files
+debug_*
+test_*
+
+# CMake generated files
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+CTestTestfile.cmake
+Testing/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
